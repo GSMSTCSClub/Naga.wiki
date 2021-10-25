@@ -8,7 +8,7 @@ Make sure you have Python installed!
 
 ### Creating a `venv`
 
-To set up a bot instance, you first want to set up a Python virtual environment. This allows you to install requirements for Python locally in the folder, rather than globally on your system.
+To set up a bot instance, you first want to set up a Python virtual environment. This allows you to install library requirements for the bot locally in the folder, rather than globally on your system.
 
 | OS               | Command                |
 |------------------|------------------------|
@@ -17,13 +17,13 @@ To set up a bot instance, you first want to set up a Python virtual environment.
 
 Then to activate the virtual environment,
 
-| Platform    | Shell      | Command                     |
-|-------------|------------|-----------------------------|
-| **Windows** | cmd        | `venv\Scripts\activate.bat` |
-|             | PowerShell | `venv\Scripts\activate.ps1` |
-| **POSIX**   | bash, zsh  | `source venv/bin/activate`  |
-|             | fish       | `source venv/bin/activate`  |
-|             | csh, tcsh  | `source venv/bin/activate`  |
+| Platform    | Shell      | Command                         |
+|-------------|------------|---------------------------------|
+| **Windows** | cmd        | `venv\Scripts\activate.bat`     |
+|             | PowerShell | `venv\Scripts\activate.ps1`     |
+| **POSIX**   | bash, zsh  | `source venv/bin/activate`      |
+|             | fish       | `source venv/bin/activate.fish` |
+|             | csh, tcsh  | `source venv/bin/activate.csh`  |
 
 Then, you should install requirements onto the virtual environment.
 

@@ -10,7 +10,7 @@ Go to the [Discord Developer Portal](https://discord.com/developers/applications
 
 Click it, and in the next prompt, set your application's name. This'll be your testing bot's name.
 
-<img src="./img/makebot1.png" width=75%></img>
+<img src="./img/makebot1.png" width=50%></img>
 
 ## Step 2
 
@@ -24,7 +24,7 @@ Underneath that, there is an *application id*. This is your bot's user ID and is
 
 Traverse to the Bot tab.
 
-<img src="./img/makebot3.png" width=75%></img>
+<img src="./img/makebot3.png" width=50%></img>
 
 In the bot tab, there should be a button to "Add Bot". Click it and the prompt after.
 

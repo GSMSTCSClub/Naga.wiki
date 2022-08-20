@@ -5,6 +5,6 @@ If you are interested in using a *different* language, ask in #bot-discussion on
 # Contributing
 
 - To start contributing, you want to [set up your testing environment](Testing).
-- The bot is divided up into *cogs*. Cogs can essentially be treated as a sort of *category* of commands for the bot. A fully commented example of a cog can be found in [example.py](..tree/main/cogs/example.py).
+- The bot is divided up into *cogs*. Cogs can essentially be treated as a sort of *category* of commands for the bot. A fully commented example of a cog can be found in [example.py](../tree/main/cogs/example.py).
 - When creating a cog, create a Python script in the `cogs/` folder with the same format as the example cog, and place any command information in there.
 - When you're done, you can push your changes and create a pull request on the main Naga page.

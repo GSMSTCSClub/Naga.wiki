@@ -58,6 +58,14 @@ Your bot user can now be invited to a test server!
 
 Make sure you have Python installed!
 
+## Cloning the repository
+
+**If you intend to contribute to the actual bot codebase,** press the fork button on the top-right of Naga's GitHub repository.
+
+On your fork (if you made one) OR Naga's GitHub repository, press the green Code button and use the link to clone the repository OR download the zip.
+
+From here, you want to open a command terminal directed into the new cloned folder. This can be done with `cd folder/` in the terminal.
+
 ## Creating a `venv`
 
 To set up a bot instance, you first want to set up a Python virtual environment. This allows you to install library requirements for the bot locally in the folder, rather than globally on your system.
